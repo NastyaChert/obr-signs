@@ -1,0 +1,13 @@
+{
+  "name": "Интерактивные таблички",
+  "version": "1.0.0",
+  "manifest_version": 1,
+  "background_url": "/obr-signs/",
+  "action": {
+    "title": "Интерактивные таблички",
+    "icon": "/obr-signs/icon.svg",
+    "popover": "/obr-signs/",
+    "height": 380,
+    "width": 320
+  }
+}

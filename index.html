@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Настройка таблички</title>
+    <style>body{color:#fff;-webkit-user-select:none;user-select:none;background:#1e2130;flex-direction:column;gap:12px;margin:0;padding:16px;font-family:sans-serif;display:flex}.token-badge{white-space:nowrap;text-overflow:ellipsis;background:#2a2f45;border-left:3px solid #bb9af7;border-radius:6px;padding:8px 12px;font-size:13px;overflow:hidden}.drop-zone{text-align:center;color:#a9b1d6;cursor:pointer;background:#161824;border:2px dashed #4a5278;border-radius:8px;padding:18px 12px;font-size:12px;transition:all .2s}.drop-zone:hover,.drop-zone.dragover{color:#fff;background:#23273a;border-color:#bb9af7}input[type=text]{box-sizing:border-box;color:#fff;background:#161824;border:1px solid #3c4260;border-radius:6px;width:100%;padding:8px;font-size:12px}#preview{object-fit:contain;border:1px solid #3c4260;border-radius:6px;max-width:100%;max-height:110px;margin:0 auto;display:none}.actions{gap:8px;display:flex}button{color:#161824;cursor:pointer;background:#bb9af7;border:none;border-radius:6px;flex:1;padding:10px;font-weight:700}button.danger{background:#f7768e;flex:.6}</style>
+    <script type="module" crossorigin src="./assets/main-BIXjjFoU.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/lib-z9IOXDxa.js">
+  </head>
+  <body>
+    <div id="status" class="token-badge">Выделите любой токен на карте...</div>
+
+    <div id="drop-zone" class="drop-zone">
+      Перетащите картинку сюда,<br />
+      нажмите для выбора файла<br />
+      или вставьте из буфера (<b>Ctrl + V</b>)
+    </div>
+    <input id="file-input" type="file" accept="image/*" hidden />
+
+    <input id="url-input" type="text" placeholder="Или вставьте ссылку (URL) на картинку..." />
+    <img id="preview" />
+
+    <div class="actions">
+      <button id="save-btn">Сохранить</button>
+      <button id="clear-btn" class="danger">Удалить</button>
+    </div>
+
+  </body>
+</html>
