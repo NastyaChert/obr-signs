@@ -1,0 +1,1 @@
+import{t}from"./lib-z9IOXDxa.js";var e=`com.custom.door-sign/image`;t.onReady(async()=>{let n=new URLSearchParams(window.location.search).get(`itemId`);if(!n)return;let r=(await t.scene.items.getItems([n]))[0]?.metadata[e];if(r){let t=document.getElementById(`sign-img`);t.src=r}});
